@@ -1,0 +1,2 @@
+# runtime pins for modmenu-honkaistarrail (9c8d-93368b)
+click>=8,<9

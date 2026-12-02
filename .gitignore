@@ -1,0 +1,5 @@
+# 9c8d-93368b
+*.log
+node_modules/
+.DS_Store
+__pycache__/
